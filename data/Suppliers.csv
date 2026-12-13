@@ -1,0 +1,9 @@
+supplier_id,supplier_name,country,city,order_cost_egp,lead_time_mean_days,lead_time_sd_days,terms
+S01,Delta Electro-Mechanical Parts,Egypt,Cairo,610,8,2.0,"Local, 30 days credit"
+S02,Alex Industrial Supplies,Egypt,Alexandria,440,4,1.5,"Local, 30 days credit"
+S03,Hengli Refrigeration Components Co.,China,Guangzhou,9850,56,12.0,"Import, CIF Alexandria, letter of credit"
+S04,Anadolu Kompresor Sanayi,Turkiye,Bursa,7050,35,8.0,"Import, CIF Alexandria"
+S05,Nile Packaging Industries,Egypt,10th of Ramadan City,830,10,3.0,"Local, 45 days credit"
+S06,Sadat City Chemicals,Egypt,Sadat City,710,12,3.0,"Local, 30 days credit"
+S07,Lombardia Termocontrolli S.r.l.,Italy,Milan,7500,42,9.0,"Import, CIF Alexandria, letter of credit"
+S08,Borg Bearings & Transmission,Egypt,Borg El Arab,390,6,2.0,"Local, cash on delivery"

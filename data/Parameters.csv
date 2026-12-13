@@ -1,0 +1,15 @@
+parameter,value,unit,description
+snapshot_date,2026-11-22,date,Date of the inventory status snapshot (Sunday = start of the planning week)
+currency,EGP,-,All monetary values in Egyptian pounds
+holding_cost_rate,0.3,per EGP per year,Annual carrying charge r (cost of capital + storage + insurance + obsolescence)
+weeks_per_year,52,weeks,Working weeks per year
+working_days_per_week,5,days,Sunday - Thursday
+review_period_weeks,1,weeks,Purchasing reviews all items and issues POs every Sunday
+target_fill_rate_A,0.98,fraction,Management target P2 (fraction of demand satisfied from shelf) for class A items
+target_fill_rate_B,0.96,fraction,Target P2 for class B items
+target_fill_rate_C,0.93,fraction,Target P2 for class C items
+target_fill_rate_critical,0.995,fraction,"Target P2 for items flagged critical = Y, regardless of class"
+abc_cutoff_A,0.8,cum. fraction,Suggested: A items account for the first ~80% of annual dollar usage
+abc_cutoff_B,0.95,cum. fraction,Suggested: B items account for the next ~15%
+max_po_lines_per_year,500,lines/year,Capacity of the purchasing team (3 buyers) for PO lines of non-seasonal items - check your plan against it
+warehouse_cycle_stock_budget_egp,7050000,EGP,Finance cap on average cycle stock value (non-seasonal items) - check your plan against it

@@ -1,0 +1,9 @@
+Finding,Count,Treatment / interpretation
+Missing demand values,116,One missing demand value per SKU was found. Prototype imputes 0 for weekly issue history; this assumption must be disclosed.
+Negative demand records,3,"Three negative records (-13, -13, -6). Prototype clips to zero for demand estimation and logs the adjustment."
+Duplicate SKU-week records,1,One duplicate SKU-week key exists. Prototype aggregates records by SKU and week; confirm whether duplicate represents split issues or duplication.
+Backordered SKUs,13,13 SKUs have positive backorders in the inventory snapshot.
+Open purchase orders,42,42 open PO records in supplied table.
+Seasonal SKUs,12,12 SKUs have monthly forecasts for 12 months.
+Critical SKUs,13,13 SKUs are flagged critical.
+Shelf-life-controlled SKUs,10,10 SKUs have a nonblank shelf_life_days value.

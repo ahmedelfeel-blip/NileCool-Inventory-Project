@@ -1,0 +1,5 @@
+Initial stock for both policies,Policy,Fill rate,Average inventory value EGP,PO lines in 52 weeks,Annualized PO lines,Demand units,Filled units
+current_min,Legacy MIN/MAX,0.9814584141139977,7457400.846153846,580,580,412640,404989
+current_min,"New weekly (R,s,S)",0.962512117099651,6559665.0,584,584,412640,397171
+current_max,Legacy MIN/MAX,0.9847881930981001,8130439.0,498,498,412640,406363
+current_max,"New weekly (R,s,S)",0.973538677782086,7361659.865384616,489,489,412640,401721

@@ -1,0 +1,117 @@
+sku,description,category,category_name,uom,unit_cost_egp,supplier_id,pack_size,min_order_qty,shelf_life_days,critical,seasonal,current_min,current_max
+SP-1007,Rotary compressor 1.5 HP R410A (NC-12),SP,Service spare part,pc,4200.0,S04,1,10,,Y,Y,42,124
+SP-1014,Rotary compressor 2.25 HP R410A (NC-18),SP,Service spare part,pc,5600.0,S04,1,10,,Y,Y,47,140
+SP-1021,Rotary compressor 3 HP R410A (NC-24),SP,Service spare part,pc,7400.0,S04,1,10,,Y,Y,15,44
+SP-1028,Main control PCB NC-12,SP,Service spare part,pc,1450.0,S03,1,10,,N,N,37,109
+SP-1035,Main control PCB NC-18,SP,Service spare part,pc,1650.0,S03,1,10,,N,N,42,125
+SP-1042,Main control PCB NC-24,SP,Service spare part,pc,1900.0,S03,1,10,,N,N,14,40
+SP-1049,Indoor fan motor 20 W (NC-12),SP,Service spare part,pc,650.0,S03,1,10,,N,Y,34,100
+SP-1056,Indoor fan motor 25 W (NC-18),SP,Service spare part,pc,720.0,S03,1,10,,N,Y,53,159
+SP-1063,Indoor fan motor 35 W (NC-24),SP,Service spare part,pc,900.0,S03,1,10,,N,Y,24,71
+SP-1070,Outdoor fan motor 40 W (NC-12/18),SP,Service spare part,pc,950.0,S03,1,10,,N,Y,39,116
+SP-1077,Outdoor fan motor 60 W (NC-24),SP,Service spare part,pc,1150.0,S03,1,10,,N,Y,16,48
+SP-1084,Run capacitor 35 uF,SP,Service spare part,pc,55.0,S03,50,50,,N,Y,378,1134
+SP-1091,Run capacitor 45 uF,SP,Service spare part,pc,70.0,S03,50,50,,N,Y,153,457
+SP-1098,4-way reversing valve,SP,Service spare part,pc,1350.0,S07,1,5,,N,N,17,50
+SP-1105,Electronic expansion valve,SP,Service spare part,pc,1100.0,S07,1,5,,N,N,14,41
+SP-1112,Universal remote control NC series,SP,Service spare part,pc,140.0,S03,20,20,,N,N,177,530
+SP-1119,Louver swing motor,SP,Service spare part,pc,95.0,S03,20,20,,N,N,114,340
+SP-1126,NTC temperature sensor (pipe),SP,Service spare part,pc,38.0,S03,100,100,,N,N,328,983
+SP-1133,Door gasket RF-300 fridge door,SP,Service spare part,pc,140.0,S01,1,1,,N,N,57,169
+SP-1140,Door gasket RF-300 freezer door,SP,Service spare part,pc,120.0,S01,1,1,,N,N,47,139
+SP-1147,Door gasket RF-360 fridge door,SP,Service spare part,pc,175.0,S01,1,1,,N,N,72,216
+SP-1154,Door gasket RF-360 freezer door,SP,Service spare part,pc,150.0,S01,1,1,,N,N,68,202
+SP-1161,Door gasket RF-450 fridge door,SP,Service spare part,pc,260.0,S01,1,1,,N,N,38,113
+SP-1168,Door gasket RF-450 freezer door,SP,Service spare part,pc,220.0,S01,1,1,,N,N,34,102
+SP-1175,Defrost heater RF-360,SP,Service spare part,pc,210.0,S03,10,10,,N,N,70,209
+SP-1182,Defrost heater RF-450,SP,Service spare part,pc,240.0,S03,10,10,,N,N,36,107
+SP-1189,Defrost timer,SP,Service spare part,pc,160.0,S03,20,20,,N,N,69,205
+SP-1196,Mechanical thermostat,SP,Service spare part,pc,240.0,S07,20,20,,N,N,120,359
+SP-1203,Fridge compressor 1/6 HP R600a,SP,Service spare part,pc,2600.0,S04,1,10,,Y,N,39,116
+SP-1210,Fridge compressor 1/5 HP R600a,SP,Service spare part,pc,2950.0,S04,1,10,,Y,N,41,122
+SP-1217,Fridge compressor 1/4 HP R600a,SP,Service spare part,pc,3400.0,S04,1,10,,Y,N,13,37
+SP-1224,Evaporator fan motor,SP,Service spare part,pc,320.0,S03,10,10,,N,N,70,210
+SP-1231,Inverter main PCB RF-450,SP,Service spare part,pc,1650.0,S03,1,10,,N,N,15,43
+SP-1238,Door hinge kit,SP,Service spare part,kit,85.0,S01,10,10,,N,N,109,327
+SP-1245,Glass shelf RF-300,SP,Service spare part,pc,280.0,S01,1,1,,N,N,26,77
+SP-1252,Glass shelf RF-360,SP,Service spare part,pc,320.0,S01,1,1,,N,N,22,65
+SP-1259,Glass shelf RF-450,SP,Service spare part,pc,380.0,S01,1,1,,N,N,13,38
+SP-1266,Crisper drawer RF-360,SP,Service spare part,pc,310.0,S01,1,1,,N,N,20,59
+SP-1273,Crisper drawer RF-450,SP,Service spare part,pc,340.0,S01,1,1,,N,N,11,31
+SP-1280,Ice tray,SP,Service spare part,pc,35.0,S01,24,24,,N,N,97,290
+SP-1287,Water filter cartridge RF-450,SP,Service spare part,pc,420.0,S07,12,12,,N,N,56,168
+SP-1294,Door handle RF-300,SP,Service spare part,pc,120.0,S01,1,1,,N,N,17,51
+SP-1301,Door handle RF-360,SP,Service spare part,pc,130.0,S01,1,1,,N,N,36,107
+SP-1308,Door handle RF-450,SP,Service spare part,pc,150.0,S01,1,1,,N,N,11,31
+SP-1315,PTC relay / overload protector,SP,Service spare part,pc,75.0,S03,50,50,,N,N,144,431
+SP-1322,LED lamp module,SP,Service spare part,pc,60.0,S03,20,20,,N,N,89,267
+SP-1329,Filter drier,SP,Service spare part,pc,45.0,S01,25,25,,N,N,197,590
+MR-1007,Deep groove ball bearing 6204-2RS,MRO,"Maintenance, repair & operations",pc,45.0,S08,10,10,,N,N,57,171
+MR-1014,Deep groove ball bearing 6205-2RS,MRO,"Maintenance, repair & operations",pc,55.0,S08,10,10,,N,N,67,200
+MR-1021,Deep groove ball bearing 6206-2RS,MRO,"Maintenance, repair & operations",pc,70.0,S08,10,10,,N,N,43,127
+MR-1028,Deep groove ball bearing 6308-2RS,MRO,"Maintenance, repair & operations",pc,180.0,S08,10,10,,N,N,13,38
+MR-1035,V-belt A42,MRO,"Maintenance, repair & operations",pc,90.0,S08,1,1,,N,N,23,68
+MR-1042,V-belt B55,MRO,"Maintenance, repair & operations",pc,120.0,S08,1,1,,N,N,16,48
+MR-1049,V-belt B68,MRO,"Maintenance, repair & operations",pc,160.0,S08,1,1,,N,N,9,25
+MR-1056,Conveyor timing belt AT10 (5 m),MRO,"Maintenance, repair & operations",pc,850.0,S08,1,1,,N,N,4,11
+MR-1063,Pneumatic cylinder seal kit,MRO,"Maintenance, repair & operations",kit,380.0,S02,1,1,,N,N,12,34
+MR-1070,Air compressor filter element,MRO,"Maintenance, repair & operations",pc,650.0,S02,1,1,,N,N,5,15
+MR-1077,Hydraulic oil ISO VG 46 (20 L pail),MRO,"Maintenance, repair & operations",pail,1450.0,S02,1,1,,N,N,6,18
+MR-1084,Gear oil ISO VG 220 (20 L pail),MRO,"Maintenance, repair & operations",pail,1700.0,S02,1,1,,N,N,4,11
+MR-1091,Grease EP2 (18 kg pail),MRO,"Maintenance, repair & operations",pail,1900.0,S02,1,1,,N,N,2,4
+MR-1098,Welding wire ER70S-6 (15 kg spool),MRO,"Maintenance, repair & operations",spool,1350.0,S02,1,1,,N,N,11,32
+MR-1105,Brazing alloy 5% silver (1 kg),MRO,"Maintenance, repair & operations",kg,4800.0,S02,1,1,,Y,N,92,275
+MR-1112,Brazing alloy 15% silver (1 kg),MRO,"Maintenance, repair & operations",kg,9500.0,S02,1,1,,Y,N,14,42
+MR-1119,Cutting disc 115 mm,MRO,"Maintenance, repair & operations",pc,18.0,S02,25,25,,N,N,434,1301
+MR-1126,HSS drill bit set,MRO,"Maintenance, repair & operations",set,420.0,S02,1,1,,N,N,5,13
+MR-1133,Safety gloves (pair),MRO,"Maintenance, repair & operations",pair,28.0,S02,12,12,,N,N,620,1858
+MR-1140,Safety glasses,MRO,"Maintenance, repair & operations",pc,45.0,S02,10,10,,N,N,69,207
+MR-1147,Ear plugs (box of 200),MRO,"Maintenance, repair & operations",box,380.0,S02,1,1,,N,N,5,14
+MR-1154,Inductive proximity sensor M18,MRO,"Maintenance, repair & operations",pc,1250.0,S07,1,1,,Y,N,2,6
+MR-1161,Contactor 25 A,MRO,"Maintenance, repair & operations",pc,950.0,S07,1,1,,N,N,4,10
+MR-1168,Fuse 10 A (servo drive),MRO,"Maintenance, repair & operations",pc,210.0,S07,10,10,,N,N,9,27
+MR-1175,Vacuum pump oil (1 L),MRO,"Maintenance, repair & operations",bottle,260.0,S02,12,12,,N,N,20,58
+MR-1182,Conveyor roller 50 mm,MRO,"Maintenance, repair & operations",pc,480.0,S08,1,1,,N,N,8,23
+MR-1189,Roller chain #40 (3 m),MRO,"Maintenance, repair & operations",pc,520.0,S08,1,1,,N,N,3,7
+MR-1196,Solenoid valve 24 VDC,MRO,"Maintenance, repair & operations",pc,1450.0,S07,1,1,,N,N,4,10
+MR-1203,Helium leak detector sensor head,MRO,"Maintenance, repair & operations",pc,38000.0,S07,1,1,,Y,N,1,2
+MR-1210,Vacuum pump 8 CFM (line spare),MRO,"Maintenance, repair & operations",pc,26000.0,S07,1,1,,Y,N,1,2
+MR-1217,Electric motor 2.2 kW (line spare),MRO,"Maintenance, repair & operations",pc,9800.0,S01,1,1,,Y,N,1,2
+MR-1224,Gearbox oil seal kit,MRO,"Maintenance, repair & operations",kit,640.0,S08,1,1,,N,N,3,8
+MR-1231,Cotton rags,MRO,"Maintenance, repair & operations",kg,22.0,S02,10,10,,N,N,297,889
+MR-1238,Masking tape 24 mm,MRO,"Maintenance, repair & operations",roll,32.0,S02,36,36,,N,N,214,641
+PK-1007,Master carton NC-12 indoor unit,PK,Packaging material,pc,95.0,S05,50,500,,N,N,2251,6751
+PK-1014,Master carton NC-12 outdoor unit,PK,Packaging material,pc,140.0,S05,50,500,,N,N,2307,6919
+PK-1021,Master carton NC-18 indoor unit,PK,Packaging material,pc,110.0,S05,50,500,,N,N,2978,8933
+PK-1028,Master carton NC-18 outdoor unit,PK,Packaging material,pc,165.0,S05,50,500,,N,N,3163,9489
+PK-1035,Master carton RF-300,PK,Packaging material,pc,210.0,S05,50,500,,N,N,2160,6480
+PK-1042,Master carton RF-360,PK,Packaging material,pc,235.0,S05,50,500,,N,N,2588,7764
+PK-1049,Master carton RF-450,PK,Packaging material,pc,260.0,S05,50,500,,N,N,1106,3316
+PK-1056,EPS foam set NC-18,PK,Packaging material,set,45.0,S05,50,500,,N,N,3421,10261
+PK-1063,EPS foam set RF-360,PK,Packaging material,set,80.0,S05,50,500,,N,N,2963,8887
+PK-1070,EPS foam set RF-450,PK,Packaging material,set,90.0,S05,50,500,,N,N,1722,5164
+PK-1077,Wooden pallet 1200x1000,PK,Packaging material,pc,260.0,S05,1,100,,N,N,636,1908
+PK-1084,Stretch film 500 mm x 300 m,PK,Packaging material,roll,520.0,S05,6,6,,N,N,231,691
+PK-1091,PP strapping roll 12 mm,PK,Packaging material,roll,640.0,S05,4,4,,N,N,70,208
+PK-1098,Energy label sticker (roll of 1000),PK,Packaging material,roll,380.0,S05,1,1,,N,N,22,65
+PK-1105,Polybag 60x90 cm (pack of 500),PK,Packaging material,pack,450.0,S05,1,1,,N,N,33,99
+PK-1112,Corner protector (pack of 200),PK,Packaging material,pack,300.0,S05,1,1,,N,N,93,279
+PK-1119,Packing tape 48 mm (box of 36),PK,Packaging material,box,650.0,S05,1,1,,N,N,28,83
+CH-1007,Refrigerant R410A (11.3 kg cylinder),CH,Chemicals & gases,cyl,3900.0,S06,1,1,,Y,Y,123,368
+CH-1014,Refrigerant R32 (9 kg cylinder),CH,Chemicals & gases,cyl,3200.0,S06,1,1,,N,Y,78,234
+CH-1021,Refrigerant R600a (6.5 kg cylinder),CH,Chemicals & gases,cyl,2700.0,S06,1,1,,N,N,33,99
+CH-1028,PU foam adhesive cartridge,CH,Chemicals & gases,pc,180.0,S06,12,12,180.0,N,N,241,722
+CH-1035,Silicone sealant cartridge,CH,Chemicals & gases,pc,95.0,S06,24,24,365.0,N,N,252,756
+CH-1042,Epoxy adhesive kit,CH,Chemicals & gases,kit,420.0,S06,1,1,270.0,N,N,27,81
+CH-1049,Powder coating paint white (20 kg box),CH,Chemicals & gases,box,3600.0,S06,1,1,180.0,N,N,83,249
+CH-1056,Paint thinner (20 L),CH,Chemicals & gases,can,1150.0,S06,1,1,,N,N,7,21
+CH-1063,Leak detection spray (400 ml),CH,Chemicals & gases,can,85.0,S06,12,12,730.0,N,N,193,577
+CH-1070,Isopropyl alcohol (20 L),CH,Chemicals & gases,can,1600.0,S06,1,1,730.0,N,N,15,45
+CH-1077,Brazing flux paste (500 g),CH,Chemicals & gases,jar,340.0,S06,10,10,365.0,N,N,61,181
+CH-1084,Thermal paste (tube),CH,Chemicals & gases,tube,120.0,S06,20,20,540.0,N,N,66,196
+CH-1091,Anti-rust spray (400 ml),CH,Chemicals & gases,can,110.0,S06,12,12,,N,N,92,274
+CH-1098,Coil cleaner (5 L),CH,Chemicals & gases,can,380.0,S06,1,1,,N,N,37,110
+CH-1105,POE compressor oil (1 L),CH,Chemicals & gases,bottle,650.0,S06,12,12,365.0,N,N,54,161
+CH-1112,Hand cleaner gel (4 L),CH,Chemicals & gases,can,140.0,S06,1,1,,N,N,60,178
+CH-1119,Nitrogen cylinder refill (50 L),CH,Chemicals & gases,cyl,350.0,S06,1,1,,N,N,301,903
+CH-1126,Thread-locker medium strength (50 ml),CH,Chemicals & gases,bottle,290.0,S06,10,10,365.0,N,N,32,95
